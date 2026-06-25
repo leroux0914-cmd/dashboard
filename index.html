@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ja" data-theme="system">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Moon Sun Clock</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="theme-switch" aria-label="テーマ切り替え">
+    <button type="button" data-theme-choice="light" aria-label="白テーマ">白</button>
+    <button type="button" data-theme-choice="dark" aria-label="黒テーマ">黒</button>
+    <button type="button" data-theme-choice="system" aria-label="システムテーマ">システム</button>
+  </div>
+
+  <main class="stage">
+    <section class="clock" aria-label="月と太陽のアナログ時計">
+      <div class="space-glow"></div>
+      <div class="outer-ring"></div>
+
+      <div class="orbit orbit-main" aria-hidden="true">
+        <i class="planet planet-top"></i>
+        <i class="planet planet-bottom"></i>
+      </div>
+      <div class="orbit orbit-side" aria-hidden="true">
+        <i class="planet planet-small planet-left"></i>
+        <i class="planet planet-small planet-right"></i>
+      </div>
+
+      <div class="decor-stars" aria-hidden="true">
+        <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+      </div>
+      <div class="star-large" aria-hidden="true">✦</div>
+
+      <div class="moon" aria-hidden="true"></div>
+      <div class="sun" aria-hidden="true">
+        <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+      </div>
+
+      <div class="bridge bridge-a" aria-hidden="true"></div>
+      <div class="bridge bridge-b" aria-hidden="true"></div>
+
+      <div class="face">
+        <div class="ticks" aria-hidden="true"></div>
+        <div class="numbers" aria-hidden="true">
+          <b style="--n:0">12</b><b style="--n:1">1</b><b style="--n:2">2</b><b style="--n:3">3</b>
+          <b style="--n:4">4</b><b style="--n:5">5</b><b style="--n:6">6</b><b style="--n:7">7</b>
+          <b style="--n:8">8</b><b style="--n:9">9</b><b style="--n:10">10</b><b style="--n:11">11</b>
+        </div>
+        <div class="hands" aria-hidden="true">
+          <i class="hand hand-hour"></i>
+          <i class="hand hand-minute"></i>
+          <i class="hand hand-second"></i>
+          <i class="center-pin"></i>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
